@@ -7,5 +7,5 @@ Here are the environments we need to support for the MVP. Later, these specifica
 - Safari latest version on iPhone and iPad
 
 ## Screen resolution
-- Minimum 640×1136 (iPhone 5)
+- Minimum 640×1136 Rendered Pixels OR 320×568 points (iPhone 5, see http://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions)
 - Maximum -
