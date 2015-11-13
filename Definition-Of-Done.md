@@ -13,7 +13,7 @@ QA have all information to work on the task, meaning only test what is relevant 
 1. **Dev done** I have done what the Description/Acceptance Criteria asks for. If not, explain what.
 2. **Comment** All comments answered
 3. **CI** All PR merged, Build success deployed on a pre-prod. If not explain where this can be tested
-4. **Impact** Explain what features my change may impact in the all product. This information will be used to help QA to do only relevant tests
+4. **Impact** Explain what features my change may impact in the all product. According to your knowledge of the software/architecture, what are the possible side effect of your code change ?
 5. **Tests done** What did you test to validate the fix and which environment did you use
 6. **New bugs** If new bugs have been encountered, jira(s) opened for them 
 7. Now you can click on "**Resolved**" with your comment
