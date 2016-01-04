@@ -10,6 +10,6 @@ Here are the environments we need to support for the MVP. Later, these specifica
 - Minimum 640×1136 Rendered Pixels OR 320×568 points (iPhone 5, see http://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions)
 - Maximum -
 
-## What is not included
-- No Windows Phone browsers
-- no MacOS desktop browers
+## What we don't need to support
+- Windows Phone browsers
+- MacOS desktop browers
