@@ -12,4 +12,4 @@ Here are the environments we need to support for the MVP. Later, these specifica
 
 ## What we don't need to support
 - Windows Phone browsers
-- MacOS desktop browers
+- MacOS desktop browsers
