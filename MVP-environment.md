@@ -3,7 +3,7 @@ Here are the environments we need to support for the MVP. Later, these specifica
 ## Browsers
 - Firefox 45+ on desktop, Tablet and Mobile
 - Chrome latest version on desktop, Tablet and Mobile
-- Internet Explorer 11+ (including Ms Edge) on desktop and Tablet only
+- Internet Explorer 11 on desktop and Tablet only
 - Safari on latest iOS 9, for iPhone5 and iPad
 
 ## Screen resolution
@@ -12,4 +12,5 @@ Here are the environments we need to support for the MVP. Later, these specifica
 
 ## What we don't need to support
 - Windows Phone browsers
+- Ms Edge
 - MacOS desktop browsers
