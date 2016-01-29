@@ -14,7 +14,7 @@ QA have all information to work on the task, meaning only test what is relevant 
 2. **Comment** All comments answered
 3. **CI** All PR merged, Build success deployed on a pre-prod. If not explain where this can be tested
 4. **Impact** Explain what features my change may impact in the all product. According to your knowledge of the software/architecture, what are the possible side effects of your code change ?
-5. **Tests done** What did you test to validate the fix and which environment did you use
+5. **Tests done** What did you test to validate the fix and which environment did you use. If it impacts smartphone (or tablet) view, then a real smartphone (or a real tablet) must have been used to validate the fix.
 6. **New bugs** If new bugs have been encountered, jira(s) opened for them 
 7. Now you can click on "**Resolved**" with your comment
 
