@@ -14,3 +14,4 @@ Here are the environments we need to support for the MVP. Later, these specifica
 - Windows Phone browsers
 - Ms Edge
 - MacOS desktop browsers
+- Desktop version on mobile browers
