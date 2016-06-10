@@ -3,7 +3,7 @@ The team agrees on these Definition Of Done (also named DoD). There can be sever
 ***
 
 ## DoD ready for dev
-Dev have all information to work on the task without ambiguity.
+Developer must have all information to work on the task without ambiguity. If dev have any doubt about what is asked, don't shut up and ask to be sure of what you have to do !
 
 ***
 
