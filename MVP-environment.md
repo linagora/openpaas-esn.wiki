@@ -4,7 +4,7 @@ Here are the environments we need to support for the MVP. Later, these specifica
 - Firefox 45+ on desktop, Tablet and Mobile
 - Chrome latest version on desktop, Tablet and Mobile
 - Internet Explorer 11 on desktop and Tablet only
-- Safari on latest iOS 9, for iPhone5 and iPad
+- Safari on latest iOS (now 10), for iPhone5+ and iPad
 
 ## Screen resolution
 - Minimum 640×1136 Rendered Pixels OR 320×568 points (iPhone 5, see http://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions)
