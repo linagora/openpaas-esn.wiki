@@ -19,8 +19,9 @@ QA have all information to work on the task, meaning only test what is relevant 
 7. **Tests done** What tests did I executed to validate the fix?
 8. **Environment tested**: Browser? Smartphone? Desktop? If it impacts smartphone (or tablet) view, then a real smartphone (or a real tablet) must have been used to validate the fix. If not **write it**
 9. **New bugs** If new bugs have been encountered, jira(s) opened for them 
-10. If this issue will be fixed when another issue will  be done, then don't mark this one "*Resolved*" but add a comment and a link "Blocked by" to the ticket. 
-11. If this is a reopen, don't edit previous DoD comment but add a new one explaining what you've done
-12. Click on "**Resolved**" with your comment only if everything is OK and can be tested
+10. **Documentation** upgraded or added if non-existent
+11. If this issue will be fixed when another issue will  be done, then don't mark this one "*Resolved*" but add a comment and a link "Blocked by" to the ticket. 
+12. If this is a reopen, don't edit previous DoD comment but add a new one explaining what you've done
+13. Click on "**Resolved**" with your comment only if everything is OK and can be tested
 
 There is no need to use a template and answer all these questions. Please just add in a comment what will be useful.
