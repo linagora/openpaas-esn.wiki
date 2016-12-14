@@ -1,0 +1,1 @@
+# Calendar's module development tips
