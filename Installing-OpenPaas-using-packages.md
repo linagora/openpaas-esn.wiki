@@ -48,20 +48,7 @@ apt-get install -y openpaas openpaas-davserver openpaas-james
 
 Removing the default mail transfer agent (_exim_) is required because OpenPaas comes with a full-featured mail server that also serves as a MTA.
 
-## On RHEL or CentOS
-
-As _root_, run:
-
-```bash
-yum install -y openpaas openpaas-davserver openpaas-james
-```
-
-## Enable services
-
-Depending on your platform, services might or might not be automatically enabled on boot and also might or might not be started after the installation.  
-To make sure this is the case, run the following commands as _root_:
-
-## On Debian
+To make sure services are started and enabled on boot, run the following commands as _root_:
 
 ```bash
 systemctl enable {mongod,elasticsearch,cassandra,redis-server,rabbitmq-server,nginx,openpaas}
@@ -69,6 +56,17 @@ systemctl start {mongod,elasticsearch,cassandra,redis-server,rabbitmq-server,ngi
 ```
 
 ## On RHEL or CentOS
+
+As _root_, run:
+
+```bash
+yum erase -y postfix
+yum install -y openpaas openpaas-davserver openpaas-james
+```
+
+Removing the default mail transfer agent (_postfix_) is required because OpenPaas comes with a full-featured mail server that also serves as a MTA.
+
+To make sure services are started and enabled on boot, run the following commands as _root_:
 
 ```bash
 systemctl enable {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,openpaas}
