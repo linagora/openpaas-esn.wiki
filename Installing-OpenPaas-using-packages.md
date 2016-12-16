@@ -51,8 +51,8 @@ Removing the default mail transfer agent (_exim_) is required because OpenPaas c
 To make sure services are started and enabled on boot, run the following commands as _root_:
 
 ```bash
-systemctl enable {mongod,elasticsearch,cassandra,redis-server,rabbitmq-server,nginx,openpaas}
-systemctl start {mongod,elasticsearch,cassandra,redis-server,rabbitmq-server,nginx,openpaas}
+systemctl enable {mongod,elasticsearch,cassandra,redis-server,rabbitmq-server,nginx,james,openpaas}
+systemctl start {mongod,elasticsearch,cassandra,redis-server,rabbitmq-server,nginx,james,openpaas}
 ```
 
 ## On RHEL or CentOS
@@ -69,8 +69,8 @@ Removing the default mail transfer agent (_postfix_) is required because OpenPaa
 To make sure services are started and enabled on boot, run the following commands as _root_:
 
 ```bash
-systemctl enable {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,openpaas}
-systemctl start {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,openpaas}
+systemctl enable {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,james,openpaas}
+systemctl start {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,james,openpaas}
 ```
 
 # Initialize OpenPaas
