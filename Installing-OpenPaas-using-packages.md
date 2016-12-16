@@ -25,6 +25,14 @@ We provide a small bootstrap script to quickly setup the required repositories o
 wget -qO - get.open-paas.org | bash
 ```
 
+or
+
+```bash
+curl -s get.open-paas.org | bash
+```
+
+depending on the availability of either `wget` or `curl` on your system.
+
 # Install packages
 
 Once the bootstrap script has run, you can install the required packages.
