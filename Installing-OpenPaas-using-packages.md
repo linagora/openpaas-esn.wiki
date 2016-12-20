@@ -1,5 +1,5 @@
 Installing OpenPaas on a server is very easy using provided system packages.  
-This installation method is currently only supported on _Debian Jessie_ and _RHEL 7_ (or its community companion _CentOS 7_)
+This installation method is currently only supported on _Debian Jessie_ and _RHEL 7_ (or its community companion _CentOS 7_). For both distributions, start from a _minimal_ installation.
 
 # Setup the target machine
 
