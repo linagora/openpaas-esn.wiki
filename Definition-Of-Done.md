@@ -7,8 +7,8 @@ Developer must have all information to work on the task without ambiguity. If de
 
 ***
 
-## DoD ready for QA
-QA have all information to work on the task, meaning only test what is relevant for this task. A developer must ask himself if the following points are clear and defined in the ticket and not subject to interpreting; If they aren't, this must be clarified
+## DoD ready for Testing
+Testing team have all information to work on the task, meaning only test what is relevant for this task. A developer must ask himself if the following points are clear and defined in the ticket and not subject to interpreting; If they aren't, this must be clarified
 
 1. **Dev done** I have done what the Description/Acceptance Criteria asks for. If not, explain what.
 2. **Comment** All comments answered
