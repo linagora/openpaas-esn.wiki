@@ -42,7 +42,7 @@ Once the bootstrap script has run, you can install the required packages.
 As _root_, run:
 
 ```bash
-apt-get remove -y exim*
+apt-get remove -y ^exim*
 apt-get install -y openpaas openpaas-davserver openpaas-james
 ```
 
