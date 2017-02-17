@@ -12,7 +12,7 @@ Testing team have all information to work on the task, meaning only test what is
 
 1. **Dev done** I have done what the Description/Acceptance Criteria asks for. If not, explain what.
 2. **Comment** All comments answered
-3. **CI** All PR merged, Build success deployed on a pre-prod. If not explain where this can be tested
+3. **CI** All PR merged, all builds are success (including job/openpaas-e2e). If not explain where this can be tested
 4. **Feature flipped** If that's a feature not activated by default, please specify it.
 5. **Feature availability** If that's a feature not available by default (for example James part not implemented and Unified Inbox feature cannot be tested without a workaround), please write it.
 6. **Impact** Explain what features my change(s) may impact in the all product. According to your knowledge of the software/architecture, what are the possible side effects of your code change ?
