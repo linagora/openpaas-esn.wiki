@@ -79,7 +79,7 @@ systemctl start {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,jame
 To create a domain and your first administrator, run the following command as the _openpaas_ user or as _root_:
 
 ```bash
-opctl init -e admin@openpaas.local
+opctl init --email admin@openpaas.local
 ```
 
 # Enjoy
