@@ -43,6 +43,7 @@ As _root_, run:
 
 ```bash
 apt-get remove -y ^exim*
+apt-get install -t jessie-backports openjdk-8-jdk
 apt-get install -y openpaas openpaas-davserver openpaas-james
 ```
 
