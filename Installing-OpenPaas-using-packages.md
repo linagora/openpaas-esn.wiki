@@ -74,6 +74,12 @@ systemctl enable {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,jam
 systemctl start {mongod,elasticsearch,cassandra,redis,rabbitmq-server,nginx,james,openpaas}
 ```
 
+You will also need to configure the firewall to access the different needed ports. For a simple test you can deactivate it:
+
+```bash
+systemctl stop firewalld
+```
+
 # Initialize OpenPaas
 
 To create a domain and your first administrator, run the following command as the _openpaas_ user or as _root_:
